@@ -10,8 +10,8 @@
 | Elemento | Riferimento |
 | --- | --- |
 | Node sorgente | Figma `55:207` "Home Page" (1440×4209), clean board `55:206` |
-| File primario | `/Users/mrc1/Desktop/frame fonte alta/Home Page .jpg` (riferimento di layout autoritativo) |
-| File secondario | `/Users/mrc1/Desktop/frame fonte alta/Home Page.pdf` |
+| File primario | `frame fonte alta/Home Page .jpg` (riferimento di layout autoritativo) |
+| File secondario | `frame fonte alta/Home Page.pdf` |
 | Screenshot legacy (solo confronto) | `tmp/figma-discovery/home-1-1275.png` (versione html.to.design, NON autoritativo) |
 | Token globali | `src/app/globals.css` (`@theme inline` + `:root` + `@layer components`) |
 | Token Figma riconciliati | vedi tabella "Figma → globals.css TOKEN RECONCILIATION" del brief (file `Due5MkbcyoGR51cExOI3Ve`) |

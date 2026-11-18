@@ -11,7 +11,7 @@
 | Voce | Riferimento |
 | --- | --- |
 | Figma node sorgente | `187:1759` "Contatti" (frame 1440×2911) — file `Due5MkbcyoGR51cExOI3Ve` |
-| File usati | `/Users/mrc1/Desktop/frame fonte alta/Contatti.pdf` (render pagina 1) + screenshot `tmp/figma-discovery/contatti-187-1759.png` |
+| File usati | `frame fonte alta/Contatti.pdf` (render pagina 1) + screenshot `tmp/figma-discovery/contatti-187-1759.png` |
 | Token reconciliation | sezione "Figma → globals.css TOKEN RECONCILIATION" del brief (autoritativa, non ri-queryata) |
 | Codice di riferimento riusato | `src/components/heros/ambient-hero.tsx` (pattern hero dark poster), `src/components/ui/button.tsx`, `src/components/layout/footer.tsx`, `src/app/globals.css` (`@layer components`) |
 

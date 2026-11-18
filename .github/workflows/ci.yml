@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: true
 
 # Il GITHUB_TOKEN dei job legge e basta: nessun job scrive sul repo. Checkout e
-# cache non chiedono altro; Lighthouse e Sonar usano i loro token, non questo.
+# cache non chiedono altro; Lighthouse usa il suo token, non questo.
 permissions:
   contents: read
 
@@ -55,7 +55,7 @@ jobs:
   # Misurato sulle 30 run riuscite prima del cambio: 7 minuti fatturati a run per i
   # cinque, contro i 3-4 stimati per questo job (somma dei passi, 187 s di mediana,
   # 212 al massimo). I passi vanno in fila; un passo rosso ferma quelli dopo, e il
-  # nome del passo dice quale. Dal 26/10/2026 `build` e `sonar` non lo aspettano.
+  # nome del passo dice quale. Dal 26/10/2026 `build` non lo aspetta.
   verifica:
     runs-on: ubuntu-latest
     # Sopra il doppio del massimo misurato (212 s), come gli altri job.
@@ -154,24 +154,6 @@ jobs:
         run: pnpm exec lhci autorun
         env:
           LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
-
-  sonar:
-    # Senza `needs` dal 26/10/2026: lo scanner legge il sorgente e non il build, e il
-    # check è advisory. Con Lighthouse dentro `build` avrebbe aspettato anche lui.
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    # CI-based SonarQube Cloud analysis. Replaces Automatic Analysis, which
-    # ignored the UI duplication exclusions on PR analysis; the repo-side
-    # sonar-project.properties applies here. Runs on PRs + push to main only
-    # (skipped on sprint/* pushes). SonarQube Cloud needs no SONAR_HOST_URL.
-    if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0 # full history → accurate new-code (PR) detection
-      - uses: SonarSource/sonarqube-scan-action@d209202bc7d53ff1cc128f7f907dac145c9d6ae9 # v8.3.0
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
   # ⛔ Niente job e2e (22/10/2026): le prove di tests/regression/ girano sul Mac con
   # `pnpm e2e:firma`, che pubblica sul commit lo stato «e2e (locale)». Il job che

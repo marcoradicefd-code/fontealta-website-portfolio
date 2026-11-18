@@ -8,8 +8,8 @@
 
 - **Node Figma sorgente:** `195:1759` "Chi siamo" (artboard 1440 × 2802).
 - **File usati (read-only su disco — NO Figma MCP):**
-  - `/Users/mrc1/Desktop/frame fonte alta/Chi siamo.pdf` (pagina 1, render full-frame — copy verbatim estratta).
-  - `/Users/mrc1/Desktop/frame fonte alta/Chi siamo.png` (1440 × 2802).
+  - `frame fonte alta/Chi siamo.pdf` (pagina 1, render full-frame — copy verbatim estratta).
+  - `frame fonte alta/Chi siamo.png` (1440 × 2802).
   - `/Volumes/PortableSSD/01_Clienti/sito fonte-alta/fontealta-website/tmp/figma-discovery/chisiamo-195-1759.png` (screenshot discovery).
 - **Token reconciliation:** facts autoritativi forniti nel brief (file Figma `Due5MkbcyoGR51cExOI3Ve`) — non ri-queriati.
 - **Anchor codice riusati:** `src/app/globals.css` (`@layer components`), `src/components/ui/section.tsx`, `src/components/ui/button.tsx`, `src/components/heros/ambient-hero.tsx` (pattern hero dark + scrim + `<Image fill>` poster), `src/components/layout/Footer`.
