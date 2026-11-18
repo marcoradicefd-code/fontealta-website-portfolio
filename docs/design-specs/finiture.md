@@ -10,7 +10,7 @@
 | ----------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Figma node sorgente     | `151:1723` "Finiture" — frame 1440×2772                                                                      |
 | File Figma              | `Due5MkbcyoGR51cExOI3Ve`                                                                                     |
-| PDF di riferimento      | `frame fonte alta/Finiture.pdf`                                                          |
+| PDF di riferimento      | `frame fonte alta/Finiture.pdf`                                                                              |
 | Screenshot discovery    | `tmp/figma-discovery/finiture-1-2250.png` (frame 1440×2772, AUTORITATIVO per node `151:1723`)               |
 | Token reconciliation    | Vedi blocco "Figma → globals.css TOKEN RECONCILIATION" (facts già estratti, non ri-query Figma)             |
 | Query dati esistente    | `FINISHES_OVERVIEW_QUERY` — `sanity/lib/queries.ts:99`                                                       |
