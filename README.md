@@ -51,8 +51,6 @@ cp .env.example .env.local   # inserisci ID progetto e dataset Sanity
 pnpm dev                     # http://localhost:3000
 ```
 
-Il font Satoshi non è nel repo: la sua licenza ([ITF FFL](https://www.fontshare.com/licenses/itf-ffl)) vieta di ridistribuirlo. `pnpm dev` e `pnpm build` lo scaricano da [Fontshare](https://www.fontshare.com/fonts/satoshi) con `scripts/scarica-satoshi.mjs`, che controlla l'impronta SHA-256 di ogni file.
-
 Controlli prima di un commit: `pnpm format:check && pnpm typecheck && pnpm lint && pnpm test && pnpm build`.
 
 Senza un progetto Sanity configurato le pagine di catalogo non hanno contenuti da mostrare.
