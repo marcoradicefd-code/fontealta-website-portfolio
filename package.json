@@ -7,8 +7,9 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "fonts": "node scripts/scarica-satoshi.mjs",
+    "dev": "node scripts/scarica-satoshi.mjs && next dev",
+    "build": "node scripts/scarica-satoshi.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",

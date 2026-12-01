@@ -79,3 +79,8 @@ next-env.d.ts
 # Resource fork macOS (disco esterno): si rigenerano da soli, vanno ignorati
 ._*
 .DS_Store
+
+# Satoshi: licenza ITF FFL, non si ridistribuisce. Lo scarica `pnpm fonts` da Fontshare.
+/src/app/fonts/Satoshi-*.woff2
+/public/officina-tavola/fonts/Satoshi-*.woff2
+/tavola/build/fonts/Satoshi-*.woff2
